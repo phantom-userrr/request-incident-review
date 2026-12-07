@@ -1,5 +1,5 @@
 # Sanitized configuration release record
-- 09:59 UTC: storage endpoint changed from delivery-store to delivery-stroe.
+- 09:59 UTC: storage endpoint changed from delivery-store to delivery-store.
 - 10:00 UTC: release activated. ERROR records identify storage connection failures.
 - Pre-release checks validate only JSON syntax, not endpoint connectivity.
 - Release policy permits activation without a staging connectivity check.

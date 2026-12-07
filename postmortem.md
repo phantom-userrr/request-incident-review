@@ -1,6 +1,6 @@
 # Task 3 — replace five draft lines
-Why 1: engineer careless (blameful draft).
-Why 2: tell team to remember (not a systemic cause).
-Root cause: unknown (incomplete).
-Action 1: be careful (no owner/date).
-Action 2: test something (no owner/date).
+Why 1: Storage endpoint was changed from delivery-store to delivery-stroe.
+Why 2: Pre-release checks validate only JSON syntax, not endpoint connectivity.
+Root cause: Release policy permits activation without a staging connectivity check.
+Action 1: Previous configuration has been restored.
+Action 2: Update/read-back is passed.

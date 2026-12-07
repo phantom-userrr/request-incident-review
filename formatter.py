@@ -4,8 +4,8 @@ import json
 
 def format_event(event):
     return json.dumps({
-        "time": event["timestamp"],
-        "severity": event["level"],
-        "id": event["request_id"],
-        "text": event["message"],
+        "timestamp": event["timestamp"],
+        "level": event["level"],
+        "request_id": event["request_id"],
+        "message": event["message"],
     }, separators=(",", ":"))
